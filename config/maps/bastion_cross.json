@@ -1,0 +1,52 @@
+{
+  "id": "bastion_cross",
+  "name": "Bastion Cross",
+  "description": "Tighter center cross-cover favoring Thrower arc control and Tank ambush angles.",
+  "width": 40,
+  "depth": 40,
+  "objective": {
+    "x": 0,
+    "z": 0,
+    "radius": 4.2
+  },
+  "spawns": {
+    "teamA": [
+      { "x": -16.5, "z": -4 },
+      { "x": -16.5, "z": 0 },
+      { "x": -16.5, "z": 4 }
+    ],
+    "teamB": [
+      { "x": 16.5, "z": 4 },
+      { "x": 16.5, "z": 0 },
+      { "x": 16.5, "z": -4 }
+    ],
+    "ffa": [
+      { "x": -15, "z": -14 },
+      { "x": 15, "z": 14 },
+      { "x": -15, "z": 14 },
+      { "x": 15, "z": -14 },
+      { "x": -6, "z": -16 },
+      { "x": 6, "z": 16 }
+    ]
+  },
+  "walls": [
+    { "id": "bc_w1", "x": -4.8, "z": 0, "w": 1.6, "d": 4.6, "h": 2.3, "destructible": false, "maxHp": 0 },
+    { "id": "bc_w2", "x": 4.8, "z": 0, "w": 1.6, "d": 4.6, "h": 2.3, "destructible": false, "maxHp": 0 },
+    { "id": "bc_w3", "x": 0, "z": -5.8, "w": 4.6, "d": 1.6, "h": 2.3, "destructible": false, "maxHp": 0 },
+    { "id": "bc_w4", "x": 0, "z": 5.8, "w": 4.6, "d": 1.6, "h": 2.3, "destructible": false, "maxHp": 0 },
+
+    { "id": "bc_corner_1", "x": -11.5, "z": -8.0, "w": 3.4, "d": 1.8, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "bc_corner_2", "x": 11.5, "z": 8.0, "w": 3.4, "d": 1.8, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "bc_corner_3", "x": -11.5, "z": 8.0, "w": 3.4, "d": 1.8, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "bc_corner_4", "x": 11.5, "z": -8.0, "w": 3.4, "d": 1.8, "h": 2.2, "destructible": false, "maxHp": 0 },
+
+    { "id": "bc_c1", "x": -8.5, "z": 0, "w": 2.0, "d": 2.0, "h": 1.6, "destructible": true, "maxHp": 80 },
+    { "id": "bc_c2", "x": 8.5, "z": 0, "w": 2.0, "d": 2.0, "h": 1.6, "destructible": true, "maxHp": 80 }
+  ],
+  "bushes": [
+    { "id": "bc_b1", "x": -8.2, "z": -4.5, "w": 3.2, "d": 3.2 },
+    { "id": "bc_b2", "x": 8.2, "z": 4.5, "w": 3.2, "d": 3.2 },
+    { "id": "bc_b3", "x": -8.2, "z": 4.5, "w": 3.2, "d": 3.2 },
+    { "id": "bc_b4", "x": 8.2, "z": -4.5, "w": 3.2, "d": 3.2 }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Chaos Blast",
+  "description": "Top-down 3D arena brawler and game balancing prototype with data-driven configs, LAN multiplayer, and automated CSV match logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

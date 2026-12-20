@@ -1,0 +1,57 @@
+{
+  "id": "symmetric_arena",
+  "name": "Symmetric Proving Ground",
+  "description": "40x40 balanced mirror layout with flanking lanes, destructible crates, and center objective.",
+  "width": 40,
+  "depth": 40,
+  "objective": {
+    "x": 0,
+    "z": 0,
+    "radius": 3.8
+  },
+  "spawns": {
+    "teamA": [
+      { "x": -16, "z": -5 },
+      { "x": -16, "z": 0 },
+      { "x": -16, "z": 5 }
+    ],
+    "teamB": [
+      { "x": 16, "z": 5 },
+      { "x": 16, "z": 0 },
+      { "x": 16, "z": -5 }
+    ],
+    "ffa": [
+      { "x": -15, "z": -12 },
+      { "x": 15, "z": 12 },
+      { "x": -15, "z": 12 },
+      { "x": 15, "z": -12 },
+      { "x": 0, "z": -16 },
+      { "x": 0, "z": 16 }
+    ]
+  },
+  "walls": [
+    { "id": "w_mid_n1", "x": -5.5, "z": -5.5, "w": 3.0, "d": 1.6, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "w_mid_s1", "x": 5.5, "z": 5.5, "w": 3.0, "d": 1.6, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "w_mid_s2", "x": -5.5, "z": 5.5, "w": 3.0, "d": 1.6, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "w_mid_n2", "x": 5.5, "z": -5.5, "w": 3.0, "d": 1.6, "h": 2.2, "destructible": false, "maxHp": 0 },
+
+    { "id": "w_flank_a1", "x": -10.5, "z": 0, "w": 1.8, "d": 5.2, "h": 2.4, "destructible": false, "maxHp": 0 },
+    { "id": "w_flank_b1", "x": 10.5, "z": 0, "w": 1.8, "d": 5.2, "h": 2.4, "destructible": false, "maxHp": 0 },
+
+    { "id": "w_lane_n", "x": 0, "z": -11.5, "w": 5.6, "d": 1.8, "h": 2.2, "destructible": false, "maxHp": 0 },
+    { "id": "w_lane_s", "x": 0, "z": 11.5, "w": 5.6, "d": 1.8, "h": 2.2, "destructible": false, "maxHp": 0 },
+
+    { "id": "w_crate_a1", "x": -11.5, "z": -9.5, "w": 2.2, "d": 2.2, "h": 1.7, "destructible": true, "maxHp": 90 },
+    { "id": "w_crate_b1", "x": 11.5, "z": 9.5, "w": 2.2, "d": 2.2, "h": 1.7, "destructible": true, "maxHp": 90 },
+    { "id": "w_crate_a2", "x": -11.5, "z": 9.5, "w": 2.2, "d": 2.2, "h": 1.7, "destructible": true, "maxHp": 90 },
+    { "id": "w_crate_b2", "x": 11.5, "z": -9.5, "w": 2.2, "d": 2.2, "h": 1.7, "destructible": true, "maxHp": 90 }
+  ],
+  "bushes": [
+    { "id": "b_nw", "x": -7.5, "z": -11.5, "w": 4.0, "d": 3.5 },
+    { "id": "b_se", "x": 7.5, "z": 11.5, "w": 4.0, "d": 3.5 },
+    { "id": "b_sw", "x": -7.5, "z": 11.5, "w": 4.0, "d": 3.5 },
+    { "id": "b_ne", "x": 7.5, "z": -11.5, "w": 4.0, "d": 3.5 },
+    { "id": "b_mid_n", "x": 0, "z": -6.2, "w": 3.6, "d": 2.6 },
+    { "id": "b_mid_s", "x": 0, "z": 6.2, "w": 3.6, "d": 2.6 }
+  ]
+}
